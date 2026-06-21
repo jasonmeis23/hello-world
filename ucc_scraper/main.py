@@ -39,6 +39,7 @@ from .scrapers import (
     FloridaScraper,
     GenericBulkScraper,
     IllinoisScraper,
+    MissouriScraper,
     TexasScraper,
 )
 
@@ -74,6 +75,8 @@ def parse_args():
                    help="Illinois bulk data directory")
     p.add_argument("--ca-data-dir", metavar="DIR",
                    help="California bulk data directory")
+    p.add_argument("--mo-data-dir", metavar="DIR",
+                   help="Missouri bulk data directory (contact MO SOS at (573) 751-4936)")
 
     # Generic bulk files
     p.add_argument("--bulk-file", metavar="FILE", action="append", default=[],
@@ -129,6 +132,13 @@ def run():
         scraper = TexasScraper(start_date, end_date, data_dir=args.tx_data_dir)
         filings = list(scraper.fetch_filings())
         logger.info("Texas: %d matching filings", len(filings))
+        all_filings.extend(filings)
+
+    # Missouri
+    if args.mo_data_dir:
+        scraper = MissouriScraper(start_date, end_date, data_dir=args.mo_data_dir)
+        filings = list(scraper.fetch_filings())
+        logger.info("Missouri: %d matching filings", len(filings))
         all_filings.extend(filings)
 
     # Illinois

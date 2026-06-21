@@ -57,6 +57,7 @@ commercial aggregators for all-50-states coverage.
 | TX | `TexasScraper` | Subscription bulk data |
 | IL | `IllinoisScraper` | Paid bulk file |
 | CA | `CaliforniaScraper` | Contact SOS or use commercial vendor |
+| MO | `MissouriScraper` | Call (573) 751-4936 to order bulk file |
 | Any | `GenericBulkScraper` | Auto-detects CSV/pipe/tab/XML format |
 
 ## Airtable Integration

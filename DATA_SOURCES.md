@@ -97,6 +97,18 @@ Steps:
 - Bulk data available via Nevada SOS records request
 - **Scraper flag**: `--bulk-file ./data/nv_ucc.txt --bulk-state NV`
 
+### Missouri
+- **URL**: https://bsd.sos.mo.gov/UCC/
+- **Format**: Pipe-delimited flat files (UCC_MASTER, UCC_PARTY, UCC_COLLATERAL) — auto-detected by scraper
+- **Cost**: ~$50–$150 one-time (contact SOS to confirm)
+- **How to request**:
+  - Phone: (573) 751-4936
+  - Email: corporations@sos.mo.gov
+  - Address: 600 W. Main Street, Room 322, Jefferson City, MO 65101
+  - Ask for a "UCC data extract" with master, party, and collateral records
+- **Note**: Online portal only supports debtor-name search; collateral keyword filtering requires the bulk file
+- **Scraper flag**: `--mo-data-dir ./data/missouri`
+
 ### Pennsylvania
 - **URL**: https://www.corporations.pa.gov/search/corpsearch
 - Bulk files available via Pennsylvania DOS
@@ -133,7 +145,7 @@ Steps:
 | MI | https://www.michigan.gov/lara/bureau-list/bcs/ucc | Contact |
 | MN | https://mblsportal.sos.state.mn.us/ | Contact |
 | MS | https://www.sos.ms.gov/Business-Services/UCC | Contact |
-| MO | https://bsd.sos.mo.gov/UCC/ | Contact |
+| MO | https://bsd.sos.mo.gov/UCC/ | **$50–$150** — call (573) 751-4936 |
 | MT | https://sosmt.gov/business/ucc/ | Contact |
 | NE | https://www.nebraska.gov/apps-sos-ucc-search/ | Contact |
 | NV | https://esos.nv.gov/UCCSearch/ | On request |
